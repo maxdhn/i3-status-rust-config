@@ -55,19 +55,12 @@ format = " $icon $ip ^icon_net_down $speed_down ^icon_net_up $speed_up "
 interval = 5
 
 [[block]]
-block = "backlight"
-
-[[block]]
 block = "sound"
 driver = "pulseaudio"
 max_vol = 120
 [[block.click]]
 button = "left"
 cmd = "pavucontrol"
-
-[[block]]
-block = "battery"
-format = " $icon ($percentage) "
 
 [[block]]
 block = "time"
