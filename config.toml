@@ -50,6 +50,18 @@ warning = 20.0
 alert = 10.0
 
 [[block]]
+block = "nvidia_gpu"
+gpu_id = 0
+format = " $icon GPU0: $utilization $temperature $memory "
+interval = 1
+
+[[block]]
+block = "nvidia_gpu"
+gpu_id = 1
+format = " $icon GPU1: $utilization $temperature $memory "
+interval = 1
+
+[[block]]
 block = "net"
 format = " $icon $ip ^icon_net_down $speed_down ^icon_net_up $speed_up "
 interval = 5
